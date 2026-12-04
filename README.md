@@ -16,6 +16,6 @@
 * `94361A548_Short-Thread Alloy Steel Shoulder ...` - Alloy steel shoulder screw fastener
 * `97260A102_High-Strength Steel Nylon-Insert L...` - Nylon-insert locknut fastener
 
-### 📝 Notes
+### Notes
 * Modeled in Autodesk Fusion with visual inspiration taken from the Audi RS5 B8 front brake rotor.
 * Includes STEP geometry, native Fusion file, hardware components, and a 2D technical drawing PDF.
